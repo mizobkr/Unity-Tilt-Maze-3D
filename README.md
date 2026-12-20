@@ -1,5 +1,5 @@
 # Neon Tilt Maze 3D (Unity / C#)
-## This Project is made from zero but i use AI  to establish it completely.
+## This Project is made from zero (no ready Github) but i use AI  to establish it completely , and i don't understand all the things given by him.
 A 3-level 3D tilt-maze game built in Unity with stabilized ball physics, procedural sound effects, checkpoint respawning, persistent best-time tracking, and a neon cyan/gold UI.
 
 ## Features
